@@ -1,0 +1,134 @@
+body {
+    background-color: #F1F4F9;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    margin: 0;
+}
+
+.the-form {
+    width: 100%;
+    max-width: 660px;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.dau-the-form {
+    background-color: #0f766e;
+    color: #FFFFFF;
+    padding: 20px 26px;
+}
+
+.dau-the-form h2 {
+    margin: 0 0 8px 0;
+    font-size: 22px;
+}
+
+.dau-the-form p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.noi-dung-form {
+    padding: 26px;
+}
+
+.dong-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.nhom-nhap {
+    display: flex;
+    flex-direction: column;
+}
+
+.nhom-nhap-toan-chieu-rong {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+label {
+    font-size: 13px;
+    font-weight: bold;
+    color: #4A5568;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    padding: 10px 12px;
+    border: 1px solid #E2E8F0;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #1A202C;
+    outline: none;
+    box-sizing: border-box;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #0f766e;
+}
+
+.nhom-kiem {
+    display: flex;
+    align-items: center;
+    margin-bottom: 24px;
+    justify-content: center;
+}
+
+.nhom-kiem input[type="checkbox"] {
+    margin-right: 8px;
+    width: 16px;
+    height: 16px;
+}
+
+.nhom-kiem label {
+    font-size: 13px;
+    font-weight: normal;
+    color: #4A5568;
+    margin-bottom: 0;
+}
+
+.nhom-nut-bam {
+    display: flex;
+    gap: 12px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nut-gui {
+    background-color: #0f766e;
+    color: #FFFFFF;
+}
+
+.nut-nhap-lai {
+    background-color: #e2e8f0;
+    color: #4A5568;
+}
+
+@media (max-width: 600px) {
+    .dong-2-cot {
+        grid-template-columns: 1fr;
+    }
+}

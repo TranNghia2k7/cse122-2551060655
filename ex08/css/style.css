@@ -1,0 +1,126 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #E9ECEF;
+    margin: 0;
+    padding: 30px 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.khung-trang {
+    width: 100%;
+    max-width: 960px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.tieu-de-trang {
+    border-bottom: 3px solid #1668C1;
+    margin-bottom: 24px;
+    padding-bottom: 15px;
+}
+
+.tieu-de-trang h1 {
+    color: #1644c1;
+    margin: 0;
+    font-size: 28px;
+}
+
+.bo-cuc {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+    gap: 30px;
+}
+
+.tieu-de-menu {
+    color: #888888;
+    font-weight: bold;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.menu-trai ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu-trai li {
+    margin-bottom: 12px;
+}
+
+.menu-trai a {
+    text-decoration: none;
+    color: #1668C1;
+    font-size: 15px;
+}
+
+.menu-trai a:hover {
+    text-decoration: underline;
+}
+
+.chuyen-muc {
+    margin-bottom: 40px;
+}
+
+.tieu-de-chuyen-muc {
+    background-color: #1668C1;
+    color: #FFFFFF;
+    padding: 8px 12px;
+    font-size: 16px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.bai-viet {
+    display: grid;
+    grid-template-columns: 1fr 140px;
+    gap: 20px;
+    margin-bottom: 24px;
+    align-items: start;
+}
+
+.thong-tin h3 {
+    color: #1668C1;
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.thong-tin p {
+    margin: 0;
+    line-height: 1.5;
+    font-size: 14px;
+    color: #333333;
+}
+
+.bai-viet img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.ve-dau-trang {
+    display: block;
+    margin-top: 15px;
+    color: #1668C1;
+    text-decoration:none;
+    font-size: 14px;
+    font-style: italic;
+}
+
+.ve-dau-trang:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .bo-cuc {
+        grid-template-columns: 1fr;
+    }
+}
