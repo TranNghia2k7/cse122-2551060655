@@ -1,0 +1,141 @@
+:root {
+    --color-bg: #f8f5fd;
+    --color-surface: #f5fdfb;
+    --color-text: #1f2421;
+    --color-accent: #e65100;
+    --color-aside-border: #2e7d32;
+    --color-aside-bg: #f4fbf4;
+    --font-serif: "Times New Roman", Times, serif;
+    --radius-md: 8px;
+    --space-gap: 24px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-serif);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.page-main {
+    max-width: 840px;
+    margin: 0 auto;
+    padding: 32px 24px;
+}
+
+.article-card {
+    background-color: var(--color-surface);
+}
+
+.article-header {
+    margin-bottom: 18px;
+}
+
+.article-title {
+    margin: 0;
+    color: var(--color-accent);
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.article-title span {
+    display: block;
+    font-size: 0.6em;
+    font-weight: 400;
+    margin-top: 2px;
+}
+
+.article-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: var(--space-gap);
+    align-items: start;
+}
+
+.article-body p {
+    margin: 0 0 16px;
+}
+
+.article-body p:last-child {
+    margin-bottom: 0;
+}
+
+.article-grid p:first-of-type::first-letter {
+    float: left;
+    color: var(--color-accent);
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 0.85;
+    padding-top: 4px;
+    padding-right: 6px;
+}
+
+.article-media {
+    margin: 0;
+}
+
+.article-media img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: var(--radius-md);
+    transition: transform 0.25s ease;
+}
+
+.article-media img:hover {
+    transform: scale(1.02);
+}
+
+.culinary-aside {
+    margin-top: var(--space-gap);
+    padding: 18px 22px;
+    border: 2px solid var(--color-aside-border);
+    border-radius: var(--radius-md);
+    background-color: var(--color-aside-bg);
+}
+
+.aside-title {
+    margin: 0 0 12px;
+    color: var(--color-aside-border);
+    font-size: 1.1rem;
+    font-style: italic;
+    font-weight: 700;
+}
+
+.specialty-list {
+    margin: 0;
+    padding-left: 20px;
+    columns: 2;
+    column-gap: 32px;
+    list-style-type: disc;
+}
+
+.specialty-list li {
+    margin-bottom: 6px;
+    break-inside: avoid;
+}
+
+@media (max-width: 640px) {
+    .page-main {
+        padding: 20px 16px;
+    }
+
+    .article-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .specialty-list {
+        columns: 1;
+    }
+}
