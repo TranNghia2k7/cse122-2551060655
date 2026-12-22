@@ -13,12 +13,18 @@ cse122-2551060655/
 │   └── css/
 │       └── style.css
 ├── ...
-└── ex18/
+├── ex18/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── Diendien.jpg
+└── ex19/
     ├── index.html
     ├── css/
     │   └── style.css
     └── images/
-        └── Diendien.jpg
+        └── muine.jpg
 ```
 
 Mỗi bài tập được tổ chức trong thư mục riêng `exNN/` gồm tệp HTML chính (`index.html`), tệp định kiểu riêng (`css/style.css`) và thư mục tài nguyên ảnh (`images/`) nếu có.
@@ -29,6 +35,7 @@ Mỗi bài tập được tổ chức trong thư mục riêng `exNN/` gồm tệ
 | --- | --- | --- |
 | Bài 01 – 11 | `ex01/` – `ex11/` | HTML5 cơ bản, thẻ ngữ nghĩa, bảng, biểu mẫu, `figure`/`figcaption` |
 | Bài 18 | `ex18/` | Bài viết “Bông điên điển” & danh sách ẩm thực 2 cột — CSS Grid (`2fr 1fr`), Drop Cap (`p:first-of-type::first-letter`), Multi-column (`columns: 2`), Responsive |
+| Bài 19 | `ex19/` | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” — CSS Grid (`300px 1fr`), `text-shadow` kép, `box-shadow`, viền nét đứt (`dashed`), tô nổi bật từ khóa địa danh |
 
 ## Công nghệ sử dụng
 
@@ -42,7 +49,7 @@ Mỗi bài tập được tổ chức trong thư mục riêng `exNN/` gồm tệ
    git clone https://github.com/TranNghia2k7/cse122-2551060655.git
    cd cse122-2551060655
    ```
-2. Mở trực tiếp tệp `index.html` trong thư mục bài cần xem (ví dụ `ex18/index.html`) bằng trình duyệt web, hoặc dùng tiện ích **Live Server** trong VS Code.
+2. Mở trực tiếp tệp `index.html` trong thư mục bài cần xem (ví dụ `ex18/index.html`, `ex19/index.html`) bằng trình duyệt web, hoặc dùng tiện ích **Live Server** trong VS Code.
 
 ## Tác giả
 
