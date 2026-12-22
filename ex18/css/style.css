@@ -33,6 +33,7 @@ body {
 
 .article-card {
     background-color: var(--color-surface);
+    padding: 32px 24px;
 }
 
 .article-header {
