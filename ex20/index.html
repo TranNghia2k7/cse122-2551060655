@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Phòng thí nghiệm 13 hiệu ứng ảnh với CSS3 Filter, Transform và SVG Filter.">
+    <title>Phòng thí nghiệm hiệu ứng ảnh — CSS3 & SVG Filter</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <svg class="svg-filters" width="0" height="0" aria-hidden="true" focusable="false">
+        <defs>
+            <filter id="wave">
+                <feTurbulence type="turbulence" baseFrequency="0.02 0.06" numOctaves="2" result="noise"></feTurbulence>
+                <feDisplacementMap in="SourceGraphic" in2="noise" scale="16" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+            </filter>
+        </defs>
+    </svg>
+
+    <main class="filter-lab">
+        <section class="image-stage" aria-labelledby="stage-title">
+            <figure class="stage-figure">
+                <img
+                    id="preview-image"
+                    class="showcase-image effect-gray"
+                    src="images/hoahong.gif"
+                    alt="Hoa hồng đỏ trên nền trong suốt dùng thử nghiệm 13 hiệu ứng CSS3 Filter và Transform"
+                    width="400"
+                    height="400"
+                    decoding="async"
+                    fetchpriority="high"
+                >
+            </figure>
+            <h1 id="stage-title" class="art-title">Special For You</h1>
+            <p id="effect-status" class="sr-only" aria-live="polite">Hiệu ứng đang áp dụng: Gray</p>
+        </section>
+
+        <section class="control-bar" role="group" aria-label="Chọn 13 hiệu ứng ảnh CSS3 và SVG Filter">
+            <button type="button" class="effect-btn is-active" data-effect="effect-gray" aria-pressed="true">Gray</button>
+            <button type="button" class="effect-btn" data-effect="effect-xray" aria-pressed="false">Xray</button>
+            <button type="button" class="effect-btn" data-effect="effect-invert" aria-pressed="false">Invert</button>
+            <button type="button" class="effect-btn" data-effect="effect-fliph" aria-pressed="false">FlipH</button>
+            <button type="button" class="effect-btn" data-effect="effect-flipv" aria-pressed="false">FlipV</button>
+            <button type="button" class="effect-btn" data-effect="effect-glow" aria-pressed="false">Glow</button>
+            <button type="button" class="effect-btn" data-effect="effect-shadow" aria-pressed="false">Shadow</button>
+            <button type="button" class="effect-btn" data-effect="effect-bold-shadow" aria-pressed="false">Bold Shadow</button>
+            <button type="button" class="effect-btn" data-effect="effect-drop-shadow" aria-pressed="false">DropShadow</button>
+            <button type="button" class="effect-btn" data-effect="effect-blur" aria-pressed="false">Blur</button>
+            <button type="button" class="effect-btn" data-effect="effect-wave" aria-pressed="false">Wave</button>
+            <button type="button" class="effect-btn" data-effect="effect-mask" aria-pressed="false">Mask</button>
+            <button type="button" class="effect-btn" data-effect="effect-alpha" aria-pressed="false">Alpha</button>
+        </section>
+    </main>
+</body>
+</html>
