@@ -10,11 +10,83 @@
 <body>
     <main class="gallery-page">
         <header class="gallery-header">
-            <h1>Thư viện ảnh — Hiệu ứng Hover</h1>
+            <h1 id="gallery-title">Thư viện ảnh — Hiệu ứng Hover</h1>
             <p>Rê chuột lên ảnh để thấy hiệu ứng phóng to (zoom) và lớp phủ chú thích.</p>
         </header>
 
-        <section class="gallery-grid"></section>
+        <section class="gallery-grid" aria-labelledby="gallery-title">
+            <figure class="gallery-card" tabindex="0">
+                <img
+                    src="images/1-vinh-ha-long.jpg"
+                    alt="Toàn cảnh Vịnh Hạ Long với hàng dừa và bãi biển xanh"
+                    width="1280"
+                    height="855"
+                    decoding="async"
+                    fetchpriority="high"
+                >
+                <figcaption class="gallery-overlay">Vịnh Hạ Long</figcaption>
+            </figure>
+
+            <figure class="gallery-card" tabindex="0">
+                <img
+                    src="images/2-son-doong.jpg"
+                    alt="Khung cảnh kỳ vĩ bên trong Hang Sơn Đoòng với khu rừng nguyên sinh"
+                    width="768"
+                    height="1024"
+                    decoding="async"
+                    fetchpriority="high"
+                >
+                <figcaption class="gallery-overlay">Hang Sơn Đoòng</figcaption>
+            </figure>
+
+            <figure class="gallery-card" tabindex="0">
+                <img
+                    src="images/3-thac-ban-gioc.jpg"
+                    alt="Thác Bản Giốc hùng vĩ đổ nước trắng xóa giữa núi non Cao Bằng"
+                    width="1280"
+                    height="960"
+                    decoding="async"
+                    fetchpriority="high"
+                >
+                <figcaption class="gallery-overlay">Thác Bản Giốc</figcaption>
+            </figure>
+
+            <figure class="gallery-card" tabindex="0">
+                <img
+                    src="images/4-fansipan.jpg"
+                    alt="Biển mây bồng bềnh trên đỉnh Fansipan ở Sa Pa"
+                    width="1280"
+                    height="854"
+                    decoding="async"
+                    loading="lazy"
+                >
+                <figcaption class="gallery-overlay">Fansipan</figcaption>
+            </figure>
+
+            <figure class="gallery-card" tabindex="0">
+                <img
+                    src="images/5-mekong.jpg"
+                    alt="Chợ nổi nhộn nhịp trên sông nước Đồng bằng sông Cửu Long"
+                    width="1280"
+                    height="853"
+                    decoding="async"
+                    loading="lazy"
+                >
+                <figcaption class="gallery-overlay">Đồng bằng sông Cửu Long</figcaption>
+            </figure>
+
+            <figure class="gallery-card" tabindex="0">
+                <img
+                    src="images/6-phong-nha.jpg"
+                    alt="Hệ thống thạch nhũ lung linh trong Động Phong Nha"
+                    width="1280"
+                    height="763"
+                    decoding="async"
+                    loading="lazy"
+                >
+                <figcaption class="gallery-overlay">Động Phong Nha</figcaption>
+            </figure>
+        </section>
     </main>
 </body>
 </html>
