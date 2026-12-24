@@ -5,6 +5,7 @@
     --vien: #e2e8f0;
     --nhan: #2563eb;
     --font-sans: "Segoe UI", Arial, sans-serif;
+    --font-mono: Consolas, "Courier New", monospace;
     --radius-card: 10px;
 }
 
@@ -30,6 +31,7 @@ body {
     font-family: var(--font-sans);
     font-size: 15px;
     line-height: 1.6;
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .theme-app {
@@ -46,8 +48,93 @@ body {
     margin-bottom: 24px;
 }
 
+.theme-title {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.theme-toggle {
+    position: relative;
+    width: 64px;
+    height: 32px;
+    padding: 0;
+    border: 1px solid var(--vien);
+    border-radius: 999px;
+    background-color: var(--vien);
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.theme-toggle::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease;
+}
+
+body.toi .theme-toggle {
+    background-color: var(--nhan);
+    border-color: var(--nhan);
+}
+
+body.toi .theme-toggle::after {
+    transform: translateX(32px);
+}
+
+.theme-toggle:focus-visible {
+    outline: 2px solid var(--nhan);
+    outline-offset: 3px;
+}
+
 .theme-content {
     display: flex;
     flex-direction: column;
     gap: 14px;
+}
+
+.info-card {
+    padding: 18px 20px;
+    background-color: var(--the);
+    border: 1px solid var(--vien);
+    border-radius: var(--radius-card);
+    transition: background-color 0.3s ease, border-color 0.3s ease, transform 0.2s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-2px);
+}
+
+.info-card h2 {
+    margin: 0 0 6px;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--nhan);
+    transition: color 0.3s ease;
+}
+
+.info-card p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.info-card code {
+    padding: 1px 5px;
+    border-radius: 4px;
+    background-color: rgba(148, 163, 184, 0.18);
+    font-family: var(--font-mono);
+    font-size: 0.92em;
+}
+
+.theme-status {
+    margin: 6px 0 0;
+    font-size: 13px;
+    opacity: 0.8;
 }
