@@ -1,0 +1,19 @@
+{
+  "name": "cse122-2551060655",
+  "version": "1.0.0",
+  "description": "Bài tập thực hành môn Phát triển ứng dụng Web cơ bản (CSE122) với HTML5, CSS3 và JavaScript thuần.",
+  "private": true,
+  "author": "Tran Nghia <168796008+TranNghia2k7@users.noreply.github.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TranNghia2k7/cse122-2551060655.git"
+  },
+  "keywords": [
+    "cse122",
+    "html5",
+    "css3",
+    "javascript",
+    "web-basics"
+  ]
+}
