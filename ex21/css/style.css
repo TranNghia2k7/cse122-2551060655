@@ -227,3 +227,68 @@ body {
     transform: translateY(-2px);
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
 }
+
+@media (max-width: 768px) {
+    .portal-layout {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
+    }
+
+    .portal-banner {
+        padding: 12px 16px;
+    }
+
+    .banner-title {
+        font-size: 18px;
+    }
+
+    .portal-main {
+        padding: 18px 16px;
+    }
+
+    .portal-ads {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        border-left: none;
+        border-top: 1px solid var(--color-border);
+    }
+
+    .ad-image {
+        max-width: 150px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #0f172a;
+        --color-surface: #1e293b;
+        --color-sample-bg: #0f172a;
+        --color-text: #e2e8f0;
+        --color-muted: #94a3b8;
+        --color-border: #334155;
+        --color-highlight: #f59e0b;
+        --color-highlight-text: #1c1917;
+    }
+
+    .section-title,
+    .topic-details summary {
+        color: #f87171;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .menu-list a,
+    .ad-image {
+        transition: none;
+    }
+
+    .ad-image:hover {
+        transform: none;
+    }
+}
