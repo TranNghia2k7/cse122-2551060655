@@ -11,10 +11,36 @@
 <body class="toi">
     <div class="theme-app">
         <header class="theme-header">
-            <h1>Chế độ Tối / Sáng</h1>
+            <h1 id="page-title" class="theme-title">Chế độ Tối / Sáng</h1>
+            <button
+                type="button"
+                id="theme-toggle"
+                class="theme-toggle"
+                role="switch"
+                aria-checked="true"
+                aria-label="Chuyển đổi giao diện Tối và Sáng"
+                aria-describedby="theme-status"
+            ></button>
         </header>
 
-        <main class="theme-content"></main>
+        <main class="theme-content" aria-labelledby="page-title">
+            <article class="info-card">
+                <h2>Biến CSS (CSS Variables)</h2>
+                <p>Toàn bộ màu sắc được khai báo trong <code>:root</code> và ghi đè bằng class <code>.toi</code>.</p>
+            </article>
+
+            <article class="info-card">
+                <h2>Chuyển đổi bằng JavaScript</h2>
+                <p>Nút gạt thêm/bỏ class <code>.toi</code> trên <code>&lt;body&gt;</code> — mọi thành phần tự đổi màu.</p>
+            </article>
+
+            <article class="info-card">
+                <h2>Chuyển màu mượt</h2>
+                <p>Dùng <code>transition</code> để màu nền và chữ chuyển dần, không bị giật.</p>
+            </article>
+
+            <p id="theme-status" class="theme-status" aria-live="polite">Đây là giao diện ở chế độ TỐI (đang bật).</p>
+        </main>
     </div>
 </body>
 </html>
