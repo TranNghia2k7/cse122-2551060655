@@ -1,0 +1,70 @@
+:root {
+    --color-brand: #c62828;
+    --color-brand-dark: #8e0000;
+    --color-highlight: #ffe082;
+    --color-page-bg: #f5f5f5;
+    --color-surface: #ffffff;
+    --color-text: #222222;
+    --color-muted: #555555;
+    --color-border: #e0e0e0;
+    --font-sans: "Segoe UI", Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-page-bg);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.portal-layout {
+    display: grid;
+    grid-template-columns: 200px 1fr 160px;
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+        "banner banner banner"
+        "menu main qc";
+    min-height: 100vh;
+    max-width: 1120px;
+    margin: 0 auto;
+    background-color: var(--color-surface);
+}
+
+.portal-banner {
+    grid-area: banner;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 20px;
+    background: var(--color-brand) url("../images/Nen_banner.jpg") center / cover no-repeat;
+    color: #ffffff;
+}
+
+.portal-menu {
+    grid-area: menu;
+    background: linear-gradient(180deg, var(--color-brand), var(--color-brand-dark));
+    padding: 12px 0;
+}
+
+.portal-main {
+    grid-area: main;
+    background-color: var(--color-surface);
+    padding: 20px 24px;
+}
+
+.portal-ads {
+    grid-area: qc;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 16px 12px;
+    background-color: var(--color-surface);
+}
