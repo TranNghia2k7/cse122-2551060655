@@ -138,3 +138,31 @@ body.toi .theme-toggle::after {
     font-size: 13px;
     opacity: 0.8;
 }
+
+@media (max-width: 600px) {
+    .theme-app {
+        padding: 22px 16px;
+    }
+
+    .theme-title {
+        font-size: 20px;
+    }
+
+    .info-card {
+        padding: 15px 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body,
+    .theme-toggle,
+    .theme-toggle::after,
+    .info-card,
+    .info-card h2 {
+        transition: none;
+    }
+
+    .info-card:hover {
+        transform: none;
+    }
+}
