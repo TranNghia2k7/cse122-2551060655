@@ -3,23 +3,96 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Cổng thông tin bài tập Lập trình Web 4 vùng sử dụng CSS Grid Areas.">
+    <meta name="description" content="Cổng thông tin bài tập Lập trình Web 4 vùng sử dụng CSS Grid Areas thay thế frameset.">
     <title>Hệ thống bài tập Lập trình Web</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <div class="portal-layout">
         <header class="portal-banner">
-            <h1>Hệ thống bài tập Lập trình Web</h1>
+            <img
+                class="banner-logo"
+                src="images/LogoTT.gif"
+                alt="Logo Trung Tâm Tin học"
+                width="96"
+                height="96"
+                decoding="async"
+                fetchpriority="high"
+            >
+            <h1 class="banner-title">Hệ thống bài tập Lập trình Web</h1>
         </header>
 
-        <nav class="portal-menu"></nav>
+        <nav class="portal-menu" aria-label="Danh mục học phần">
+            <ul class="menu-list">
+                <li><a href="#html-basics" aria-current="page">Ngôn ngữ HTML</a></li>
+                <li><a href="#javascript-basics">Ngôn ngữ JavaScript</a></li>
+                <li><a href="#js-objects">Các đối tượng trong JavaScript</a></li>
+                <li><a href="#modern-css">CSS và bố cục hiện đại</a></li>
+            </ul>
+        </nav>
 
         <main class="portal-main">
-            <h2>Bài tập HTML cơ bản</h2>
+            <section id="html-basics" class="topic-section" aria-labelledby="html-basics-title">
+                <h2 id="html-basics-title" class="section-title">Bài tập HTML cơ bản</h2>
+
+                <nav class="sub-menu-box" aria-label="Danh sách bài tập con">
+                    <ul class="sub-menu-list">
+                        <li><a href="#exercise-preview">Đảo chuỗi</a></li>
+                        <li><a href="#exercise-preview">Phân tích chuỗi</a></li>
+                        <li><a href="#exercise-preview">Tìm và thay thế</a></li>
+                    </ul>
+                </nav>
+
+                <article id="exercise-preview" class="content-box" aria-labelledby="exercise-lead">
+                    <p id="exercise-lead" class="content-lead">Thiết kế trang web có nội dung như sau:</p>
+                    <div class="sample-output">
+                        <p class="sample-org">Trung Tâm Tin học – ĐH KHTN</p>
+                        <p class="sample-greeting">Chào mừng các bạn đến với ngôn ngữ HTML</p>
+                    </div>
+                </article>
+            </section>
+
+            <section id="javascript-basics" class="topic-summary" aria-labelledby="js-basics-title">
+                <details class="topic-details">
+                    <summary id="js-basics-title">Ngôn ngữ JavaScript</summary>
+                    <p>Thực hành biến, hàm, câu lệnh điều kiện, vòng lặp và xử lý sự kiện cơ bản trên trình duyệt.</p>
+                </details>
+            </section>
+
+            <section id="js-objects" class="topic-summary" aria-labelledby="js-objects-title">
+                <details class="topic-details">
+                    <summary id="js-objects-title">Các đối tượng trong JavaScript</summary>
+                    <p>Làm việc với String, Array, Date, Math và thao tác cây tài liệu DOM hiện đại.</p>
+                </details>
+            </section>
+
+            <section id="modern-css" class="topic-summary" aria-labelledby="modern-css-title">
+                <details class="topic-details">
+                    <summary id="modern-css-title">CSS và bố cục hiện đại</summary>
+                    <p>Ứng dụng CSS Grid Areas, Flexbox, biến CSS và truy vấn media cho giao diện đáp ứng.</p>
+                </details>
+            </section>
         </main>
 
-        <aside class="portal-ads"></aside>
+        <aside class="portal-ads" aria-label="Banner quảng cáo">
+            <img
+                class="ad-image"
+                src="images/Qcao01.gif"
+                alt="Quảng cáo 1 — Khóa học lập trình web cơ bản"
+                width="130"
+                height="180"
+                decoding="async"
+            >
+            <img
+                class="ad-image"
+                src="images/Qcao02.gif"
+                alt="Quảng cáo 2 — Chương trình đào tạo công nghệ thông tin"
+                width="136"
+                height="210"
+                decoding="async"
+                loading="lazy"
+            >
+        </aside>
     </div>
 </body>
 </html>
