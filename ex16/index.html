@@ -3,17 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Ứng dụng quản lý danh sách việc cần làm (To-do List) với JavaScript thuần.">
+    <meta name="description" content="Ứng dụng quản lý danh sách việc cần làm (To-do List) với JavaScript thuần và bộ đếm tự động.">
     <title>Danh sách việc cần làm — To-do List</title>
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
 <body>
     <main class="todo-page">
-        <article class="todo-app">
+        <article class="todo-app" aria-labelledby="todo-title">
             <header class="todo-header">
-                <h1>Danh sách việc cần làm</h1>
+                <h1 id="todo-title">Danh sách việc cần làm</h1>
+                <p>Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript.</p>
             </header>
+
+            <form class="todo-form" id="todo-form" aria-label="Thêm công việc mới">
+                <label for="todo-input" class="sr-only">Nhập tên công việc mới</label>
+                <input
+                    type="text"
+                    id="todo-input"
+                    class="todo-input"
+                    placeholder="Hoàn thành bài tập Lập trình Web"
+                    autocomplete="off"
+                >
+                <button type="submit" class="btn-add">Thêm</button>
+            </form>
+
+            <ul class="todo-list" id="todo-list" aria-label="Danh sách các công việc"></ul>
+
+            <footer class="todo-footer">
+                <p class="todo-count" id="todo-count" aria-live="polite">Còn 0 việc chưa hoàn thành</p>
+            </footer>
         </article>
     </main>
 </body>
