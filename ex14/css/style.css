@@ -1,0 +1,47 @@
+:root {
+    --color-green: #2e7d32;
+    --color-green-dark: #1b5e20;
+    --color-yellow: #ffeb3b;
+    --color-page-bg: #f7faf7;
+    --color-surface: #ffffff;
+    --color-border: #e0e6df;
+    --color-text: #1f2937;
+    --color-muted: #4b5563;
+    --font-sans: "Segoe UI", Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-page-bg);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.wonders-page {
+    max-width: 1060px;
+    margin: 0 auto;
+    background-color: var(--color-surface);
+    min-height: 100vh;
+}
+
+.page-header {
+    background-color: var(--color-green);
+    color: var(--color-yellow);
+    text-align: center;
+    padding: 18px;
+}
+
+.wonders-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    padding: 20px 24px;
+}
