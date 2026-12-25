@@ -10,7 +10,8 @@ cse122-2551060655/
 ├── package.json
 ├── README.md
 ├── docs/
-│   └── ex21.png
+│   ├── ex21.png
+│   └── ex22.png
 ├── ex01/
 │   ├── index.html
 │   └── css/
@@ -36,15 +37,21 @@ cse122-2551060655/
 │   │   └── main.js
 │   └── images/
 │       └── hoahong.gif
-└── ex21/
+├── ex21/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       ├── LogoTT.gif
+│       ├── Nen_banner.jpg
+│       ├── Qcao01.gif
+│       └── Qcao02.gif
+└── ex22/
     ├── index.html
     ├── css/
     │   └── style.css
-    └── images/
-        ├── LogoTT.gif
-        ├── Nen_banner.jpg
-        ├── Qcao01.gif
-        └── Qcao02.gif
+    └── js/
+        └── script.js
 ```
 
 Mỗi bài tập được tổ chức trong thư mục riêng `exNN/` gồm tệp HTML chính (`index.html`), tệp định kiểu riêng (`css/style.css`) và thư mục tài nguyên ảnh (`images/`) nếu có.
@@ -58,6 +65,7 @@ Mỗi bài tập được tổ chức trong thư mục riêng `exNN/` gồm tệ
 | Bài 19 | `ex19/` | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” — CSS Grid (`300px 1fr`), `text-shadow` kép, `box-shadow`, viền nét đứt (`dashed`), tô nổi bật từ khóa địa danh |
 | Bài 20 | `ex20/` | Phòng thí nghiệm 13 hiệu ứng ảnh với CSS3 Filter (`grayscale`, `invert`, `drop-shadow`, `blur`, `opacity`), `transform`, SVG `<filter>` (`Wave`), chữ ánh kim `background-clip: text`, tương tác JS & hỗ trợ ARIA |
 | Bài 21 | `ex21/` | Cổng thông tin 4 vùng với CSS Grid Areas (`banner`, `menu`, `main`, `qc`), menu dọc gradient đỏ, thanh menu con màu vàng `#FFE082`, responsive gộp 1 cột & Dark Mode |
+| Bài 22 | `ex22/` | Chuyển đổi giao diện Sáng / Tối với 5 biến CSS (`:root`, `body.toi`), nút gạt pill `64×32` trượt `::after`, `js/script.js` đồng bộ ARIA & lưu `localStorage` |
 
 ## Chi tiết & Demo các bài tập
 
@@ -73,11 +81,19 @@ Mỗi bài tập được tổ chức trong thư mục riêng `exNN/` gồm tệ
 
 ![Demo Bài 21 — Cổng thông tin 4 vùng với CSS Grid Areas](docs/ex21.png)
 
+### Bài 22 — Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS (`ex22/`)
+
+- **Hệ thống 5 biến CSS ngữ nghĩa**: khai báo chế độ Sáng trong `:root` (`--nen: #ffffff`, `--chu: #0f172a`, `--the: #f1f5f9`, `--vien: #e2e8f0`, `--nhan: #2563eb`) và ghi đè chế độ Tối trong `body.toi` (`#0f172a`, `#e2e8f0`, `#1e293b`, `#334155`, `#60a5fa`).
+- **Nút gạt Toggle Switch (`64px × 32px`, `border-radius: 999px`)**: chấm tròn trắng `::after` trượt mượt bằng `transform: translateX(32px)` kèm chuyển màu mượt `transition: 0.3s`.
+- **Tương tác JavaScript (`ex22/js/script.js`)**: bật/tắt class `.toi` bằng `classList.toggle`, đồng bộ `role="switch"`, `aria-checked`, tooltip `title`, dòng trạng thái `aria-live="polite"`, lưu lựa chọn vào `localStorage` và lắng nghe `prefers-color-scheme`.
+
+![Demo Bài 22 — Chuyển đổi giao diện Sáng / Tối](docs/ex22.png)
+
 ## Công nghệ sử dụng
 
 - **HTML5**: Cấu trúc ngữ nghĩa (`header`, `main`, `article`, `section`, `aside`, `figure`), hỗ trợ trợ năng ARIA (`aria-label`, `aria-labelledby`, `aria-pressed`, `aria-live`) và SVG Filter (`feTurbulence`, `feDisplacementMap`).
 - **CSS3**: CSS Variables (`:root`), CSS Grid, Flexbox, Multi-column Layout, CSS3 Filter & Transform, `background-clip: text`, Responsive & Dark Mode Media Queries (`@media`).
-- **JavaScript (ES6+)**: Tương tác DOM tách tệp riêng (`js/main.js`), quản lý trạng thái nút và điều hướng bàn phím.
+- **JavaScript (ES6+)**: Tương tác DOM tách tệp riêng (`ex20/js/main.js`, `ex22/js/script.js`), quản lý trạng thái, `localStorage` và điều hướng bàn phím.
 
 ## Hướng dẫn chạy
 
