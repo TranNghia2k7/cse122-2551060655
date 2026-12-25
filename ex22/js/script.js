@@ -25,6 +25,9 @@ const applyTheme = (isDark) => {
 
     if (toggleButton) {
         toggleButton.setAttribute("aria-checked", String(isDark));
+        toggleButton.title = isDark
+            ? "Chuyển sang chế độ Sáng"
+            : "Chuyển sang chế độ Tối";
     }
 
     if (statusText) {
