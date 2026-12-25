@@ -1,14 +1,17 @@
 :root {
     --color-page-bg: #f5f3ff;
     --color-surface: #ffffff;
+    --color-input-bg: #ffffff;
     --color-purple: #6d28d9;
     --color-purple-hover: #5b21b6;
+    --color-check-border: #a78bfa;
     --color-border: #e5e7eb;
     --color-divider: #ede9fe;
     --color-text: #1f2937;
     --color-muted: #6b7280;
     --color-done: #9ca3af;
     --color-delete-bg: #fde2e2;
+    --color-delete-hover: #fecaca;
     --color-delete-text: #b91c1c;
     --font-sans: "Segoe UI", Arial, sans-serif;
 }
@@ -61,4 +64,199 @@ body {
     background-color: var(--color-purple);
     color: #ffffff;
     padding: 18px 24px;
+}
+
+.todo-header h1 {
+    margin: 0 0 4px;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.todo-header p {
+    margin: 0;
+    font-size: 13.5px;
+    opacity: 0.9;
+}
+
+.todo-form {
+    display: flex;
+    gap: 10px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--color-divider);
+}
+
+.todo-input {
+    flex: 1;
+    padding: 10px 14px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background-color: var(--color-input-bg);
+    color: var(--color-text);
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.todo-input:focus-visible,
+.btn-add:focus-visible,
+.todo-check:focus-visible,
+.btn-delete:focus-visible {
+    outline: 2px solid var(--color-purple);
+    outline-offset: 2px;
+}
+
+.btn-add {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--color-purple);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-add:hover {
+    background-color: var(--color-purple-hover);
+}
+
+.todo-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 24px;
+    border-bottom: 1px dashed var(--color-divider);
+    transition: background-color 0.15s ease;
+}
+
+.todo-item:hover {
+    background-color: rgba(109, 40, 217, 0.04);
+}
+
+.todo-check {
+    position: relative;
+    width: 20px;
+    height: 20px;
+    padding: 0;
+    border: 2px solid var(--color-check-border);
+    border-radius: 5px;
+    background-color: transparent;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.todo-item.done .todo-check {
+    background-color: var(--color-purple);
+    border-color: var(--color-purple);
+}
+
+.todo-item.done .todo-check::after {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 2px;
+    width: 6px;
+    height: 10px;
+    border: solid #ffffff;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.todo-text {
+    flex: 1;
+    font-size: 14.5px;
+    cursor: pointer;
+    word-break: break-word;
+}
+
+.todo-item.done .todo-text {
+    text-decoration: line-through;
+    color: var(--color-done);
+}
+
+.btn-delete {
+    padding: 5px 12px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--color-delete-bg);
+    color: var(--color-delete-text);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.btn-delete:hover {
+    background-color: var(--color-delete-hover);
+}
+
+.todo-empty {
+    padding: 22px 24px;
+    text-align: center;
+    color: var(--color-muted);
+    font-size: 14px;
+}
+
+.todo-footer {
+    padding: 14px 24px;
+}
+
+.todo-count {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--color-muted);
+}
+
+@media (max-width: 520px) {
+    .todo-header,
+    .todo-form,
+    .todo-item,
+    .todo-footer {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .todo-form {
+        flex-direction: column;
+    }
+
+    .btn-add {
+        width: 100%;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #0f172a;
+        --color-surface: #1e293b;
+        --color-input-bg: #0f172a;
+        --color-purple: #7c3aed;
+        --color-purple-hover: #6d28d9;
+        --color-border: #334155;
+        --color-divider: #334155;
+        --color-text: #f1f5f9;
+        --color-muted: #94a3b8;
+        --color-done: #64748b;
+        --color-delete-bg: rgba(239, 68, 68, 0.2);
+        --color-delete-hover: rgba(239, 68, 68, 0.32);
+        --color-delete-text: #fca5a5;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .btn-add,
+    .todo-item,
+    .todo-check,
+    .btn-delete {
+        transition: none;
+    }
 }
