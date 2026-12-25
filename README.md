@@ -7,7 +7,10 @@ Kho lưu trữ bài tập thực hành môn **Phát triển ứng dụng Web cơ
 ```text
 cse122-2551060655/
 ├── .gitignore
+├── package.json
 ├── README.md
+├── docs/
+│   └── ex21.png
 ├── ex01/
 │   ├── index.html
 │   └── css/
@@ -25,14 +28,23 @@ cse122-2551060655/
 │   │   └── style.css
 │   └── images/
 │       └── muine.jpg
-└── ex20/
+├── ex20/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── main.js
+│   └── images/
+│       └── hoahong.gif
+└── ex21/
     ├── index.html
     ├── css/
     │   └── style.css
-    ├── js/
-    │   └── main.js
     └── images/
-        └── hoahong.gif
+        ├── LogoTT.gif
+        ├── Nen_banner.jpg
+        ├── Qcao01.gif
+        └── Qcao02.gif
 ```
 
 Mỗi bài tập được tổ chức trong thư mục riêng `exNN/` gồm tệp HTML chính (`index.html`), tệp định kiểu riêng (`css/style.css`) và thư mục tài nguyên ảnh (`images/`) nếu có.
@@ -45,6 +57,21 @@ Mỗi bài tập được tổ chức trong thư mục riêng `exNN/` gồm tệ
 | Bài 18 | `ex18/` | Bài viết “Bông điên điển” & danh sách ẩm thực 2 cột — CSS Grid (`2fr 1fr`), Drop Cap (`p:first-of-type::first-letter`), Multi-column (`columns: 2`), Responsive |
 | Bài 19 | `ex19/` | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” — CSS Grid (`300px 1fr`), `text-shadow` kép, `box-shadow`, viền nét đứt (`dashed`), tô nổi bật từ khóa địa danh |
 | Bài 20 | `ex20/` | Phòng thí nghiệm 13 hiệu ứng ảnh với CSS3 Filter (`grayscale`, `invert`, `drop-shadow`, `blur`, `opacity`), `transform`, SVG `<filter>` (`Wave`), chữ ánh kim `background-clip: text`, tương tác JS & hỗ trợ ARIA |
+| Bài 21 | `ex21/` | Cổng thông tin 4 vùng với CSS Grid Areas (`banner`, `menu`, `main`, `qc`), menu dọc gradient đỏ, thanh menu con màu vàng `#FFE082`, responsive gộp 1 cột & Dark Mode |
+
+## Chi tiết & Demo các bài tập
+
+### Bài 21 — Bố cục cổng thông tin 4 vùng với CSS Grid Areas (`ex21/`)
+
+- **Bố cục 4 vùng chuẩn CSS Grid Areas**: `grid-template-columns: 200px 1fr 160px` và `grid-template-areas: "banner banner banner" "menu main qc"` thay thế hoàn toàn `<frameset>`.
+- **Các vùng chức năng**:
+  - **Banner** (`header.portal-banner`): nền đỏ `#C62828` kết hợp `images/Nen_banner.jpg`, logo `LogoTT.gif` (`96×96`) và tiêu đề *“Hệ thống bài tập Lập trình Web”*.
+  - **Menu dọc trái** (`nav.portal-menu`): nền chuyển sắc `#C62828 → #8E0000` gồm 4 chuyên mục liên kết tới các vùng nội dung thật trong trang.
+  - **Nội dung chính** (`main.portal-main`): tiêu đề *“Bài tập HTML cơ bản”*, thanh menu con nền `#FFE082` (*Đảo chuỗi · Phân tích chuỗi · Tìm và thay thế*) và khung bài tập mẫu.
+  - **Quảng cáo phải** (`aside.portal-ads`): 2 banner `Qcao01.gif` (`130×180`) và `Qcao02.gif` (`136×210`).
+- **Responsive & Trợ năng**: gộp toàn bộ 4 vùng về 1 cột ở `<= 768px`, hỗ trợ `@media (prefers-color-scheme: dark)`, `prefers-reduced-motion`, `aria-label` và `aria-labelledby`.
+
+![Demo Bài 21 — Cổng thông tin 4 vùng với CSS Grid Areas](docs/ex21.png)
 
 ## Công nghệ sử dụng
 
@@ -59,7 +86,7 @@ Mỗi bài tập được tổ chức trong thư mục riêng `exNN/` gồm tệ
    git clone https://github.com/TranNghia2k7/cse122-2551060655.git
    cd cse122-2551060655
    ```
-2. Mở trực tiếp tệp `index.html` trong thư mục bài cần xem (ví dụ `ex18/index.html`, `ex19/index.html`, `ex20/index.html`) bằng trình duyệt web, hoặc dùng tiện ích **Live Server** trong VS Code.
+2. Mở trực tiếp tệp `index.html` trong thư mục bài cần xem (ví dụ `ex18/index.html`, `ex21/index.html`) bằng trình duyệt web, hoặc dùng tiện ích **Live Server** trong VS Code.
 
 ## Tác giả
 
