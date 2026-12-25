@@ -3,6 +3,7 @@
     --color-clock-bg: #000000;
     --color-card-bg: #ffffff;
     --color-accent: #c62828;
+    --shadow-soft: 0 8px 24px rgba(15, 23, 42, 0.12);
     --font-serif: "Times New Roman", Times, serif;
     --font-sans: "Segoe UI", Arial, sans-serif;
     --radius-md: 8px;
@@ -51,7 +52,73 @@ body {
     align-items: center;
     justify-content: center;
     gap: 6px;
-    padding: 10px 14px;
+    width: 100%;
+    padding: 14px 18px;
     background-color: var(--color-clock-bg);
     border-radius: var(--radius-md);
+    box-shadow: var(--shadow-soft);
+}
+
+.digital-clock img {
+    display: block;
+    height: 52px;
+    width: auto;
+    image-rendering: pixelated;
+}
+
+.clock-colon {
+    transition: opacity 0.18s ease;
+}
+
+.clock-colon.is-dim {
+    opacity: 0.25;
+}
+
+.greeting-box {
+    margin: 0;
+    padding: 10px 24px;
+    background-color: var(--color-card-bg);
+    color: var(--color-accent);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-soft);
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-style: italic;
+    font-weight: 700;
+    text-align: center;
+}
+
+@media (max-width: 460px) {
+    .digital-clock {
+        padding: 12px;
+        gap: 4px;
+    }
+
+    .digital-clock img {
+        height: 40px;
+    }
+
+    .greeting-box {
+        font-size: 19px;
+        padding: 10px 18px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #0f172a;
+        --color-card-bg: #1e293b;
+        --color-accent: #f87171;
+        --shadow-soft: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .clock-colon {
+        transition: none;
+    }
+
+    .clock-colon.is-dim {
+        opacity: 1;
+    }
 }
