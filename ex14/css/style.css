@@ -7,6 +7,7 @@
     --color-border: #e0e6df;
     --color-text: #1f2937;
     --color-muted: #4b5563;
+    --shadow-hover: 0 8px 22px rgba(27, 94, 32, 0.14);
     --font-sans: "Segoe UI", Arial, sans-serif;
 }
 
@@ -36,12 +37,119 @@ body {
     background-color: var(--color-green);
     color: var(--color-yellow);
     text-align: center;
-    padding: 18px;
+    padding: 18px 20px;
+}
+
+.page-header h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.intro-lead {
+    margin: 0;
+    padding: 14px 24px;
+    color: var(--color-green-dark);
+    font-style: italic;
+    font-size: 14px;
+    border-bottom: 1px solid var(--color-border);
 }
 
 .wonders-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 18px;
-    padding: 20px 24px;
+    padding: 20px 24px 28px;
+}
+
+.wonder-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.wonder-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-hover);
+}
+
+.wonder-card img {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-bottom: 3px solid var(--color-green);
+}
+
+.wonder-body {
+    padding: 12px 14px 14px;
+}
+
+.wonder-title {
+    margin: 0 0 6px;
+    color: var(--color-green-dark);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.wonder-desc {
+    margin: 0;
+    color: var(--color-muted);
+    font-size: 13.5px;
+    line-height: 1.5;
+}
+
+.noscript-note {
+    grid-column: 1 / -1;
+    margin: 0;
+    color: var(--color-muted);
+}
+
+@media (max-width: 840px) {
+    .wonders-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 540px) {
+    .page-header h1 {
+        font-size: 20px;
+    }
+
+    .intro-lead,
+    .wonders-grid {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .wonders-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-green: #2e7d32;
+        --color-green-dark: #86efac;
+        --color-page-bg: #0f172a;
+        --color-surface: #1e293b;
+        --color-border: #334155;
+        --color-text: #f1f5f9;
+        --color-muted: #cbd5e1;
+        --shadow-hover: 0 8px 22px rgba(0, 0, 0, 0.45);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wonder-card {
+        transition: none;
+    }
+
+    .wonder-card:hover {
+        transform: none;
+    }
 }
