@@ -1,6 +1,7 @@
 :root {
     --color-page-bg: #0f172a;
     --color-shell: #111827;
+    --color-shell-border: #1f2937;
     --color-screen-bg: #022c22;
     --color-screen-text: #4ade80;
     --color-num: #25313f;
@@ -57,12 +58,138 @@ body {
     margin: 0 auto;
     padding: 18px;
     background-color: var(--color-shell);
+    border: 1px solid var(--color-shell-border);
     border-radius: 16px;
     box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.calc-screen {
+    padding: 14px 16px;
+    margin-bottom: 14px;
+    background-color: var(--color-screen-bg);
+    color: var(--color-screen-text);
+    border-radius: 10px;
+    font-family: var(--font-mono);
+    text-align: right;
+    overflow: hidden;
+}
+
+.calc-expression {
+    min-height: 22px;
+    font-size: 14px;
+    opacity: 0.85;
+    word-break: break-all;
+}
+
+.calc-result {
+    display: block;
+    margin-top: 4px;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.15;
+    word-break: break-all;
 }
 
 .calc-keypad {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 9px;
+}
+
+.key {
+    height: 50px;
+    border: none;
+    border-radius: 10px;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.key:active {
+    transform: scale(0.96);
+}
+
+.key:focus-visible {
+    outline: 2px solid var(--color-screen-text);
+    outline-offset: 2px;
+}
+
+.key-num {
+    background-color: var(--color-num);
+}
+
+.key-num:hover {
+    background-color: var(--color-num-hover);
+}
+
+.key-op {
+    background-color: var(--color-op);
+}
+
+.key-op:hover {
+    background-color: var(--color-op-hover);
+}
+
+.key-clear {
+    background-color: var(--color-clear);
+}
+
+.key-clear:hover {
+    background-color: var(--color-clear-hover);
+}
+
+.key-util {
+    background-color: var(--color-util);
+}
+
+.key-util:hover {
+    background-color: var(--color-util-hover);
+}
+
+.key-equals {
+    grid-column: span 3;
+    background-color: var(--color-equals);
+}
+
+.key-equals:hover {
+    background-color: var(--color-equals-hover);
+}
+
+.key-wide {
+    grid-column: span 2;
+}
+
+@media (max-width: 360px) {
+    .calculator {
+        padding: 14px;
+    }
+
+    .key {
+        height: 46px;
+        font-size: 16px;
+    }
+
+    .calc-result {
+        font-size: 28px;
+    }
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+        --color-page-bg: #e2e8f0;
+        --color-shell-border: #334155;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .key {
+        transition: none;
+    }
+
+    .key:active {
+        transform: none;
+    }
 }
