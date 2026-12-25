@@ -134,11 +134,23 @@ body {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 8px 22px;
-    list-style: disc;
+    gap: 8px 18px;
+    list-style: none;
     color: var(--color-highlight-text);
     margin: 0;
-    padding-left: 18px;
+    padding: 0;
+}
+
+.sub-menu-list li {
+    display: inline-flex;
+    align-items: center;
+}
+
+.sub-menu-list li::before {
+    content: "•";
+    margin-right: 6px;
+    color: var(--color-highlight-text);
+    font-weight: 700;
 }
 
 .sub-menu-list a {
