@@ -4,6 +4,8 @@
     --color-card-bg: rgba(255, 255, 255, 0.94);
     --color-sheet-bg: #ffffff;
     --color-sheet-border: #cccccc;
+    --color-input-bg: #ffffff;
+    --color-input-border: #cbd5e1;
     --color-text: #1f2937;
     --color-btn-bg: #475569;
     --color-btn-hover: #334155;
@@ -48,4 +50,161 @@ body {
     background-color: var(--color-card-bg);
     border-radius: 10px;
     box-shadow: 0 10px 28px rgba(15, 23, 42, 0.14);
+}
+
+.calendar-sheet {
+    padding: 18px 16px 20px;
+    background-color: var(--color-sheet-bg);
+    border: 1px solid var(--color-sheet-border);
+    border-radius: 8px;
+    text-align: center;
+    font-family: var(--font-serif);
+}
+
+.calendar-year {
+    color: var(--color-red);
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.calendar-month {
+    color: var(--color-blue);
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.calendar-day {
+    color: var(--color-red);
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.05;
+    margin: 4px 0;
+}
+
+.calendar-weekday {
+    color: var(--color-blue);
+    font-size: 18px;
+    font-weight: 700;
+    margin-top: 4px;
+}
+
+.greeting-text {
+    margin: 16px 0;
+    color: var(--color-red);
+    font-family: var(--font-serif);
+    font-size: 17px;
+    font-style: italic;
+    font-weight: 700;
+    text-align: center;
+}
+
+.calendar-form {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 14px;
+    border: 2px solid var(--color-blue);
+    border-radius: 8px;
+    background-color: var(--color-sheet-bg);
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    flex: 1;
+}
+
+.input-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+.input-group input {
+    width: 100%;
+    padding: 6px 8px;
+    border: 1px solid var(--color-input-border);
+    border-radius: 6px;
+    background-color: var(--color-input-bg);
+    color: var(--color-text);
+    font-family: inherit;
+    font-size: 14px;
+    text-align: center;
+}
+
+.input-group input:focus-visible,
+.btn-print:focus-visible {
+    outline: 2px solid var(--color-blue);
+    outline-offset: 2px;
+}
+
+.btn-print {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--color-btn-bg);
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-print:hover {
+    background-color: var(--color-btn-hover);
+}
+
+.btn-print:active {
+    transform: translateY(1px);
+}
+
+.form-error {
+    margin: 10px 0 0;
+    min-height: 18px;
+    color: var(--color-red);
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+}
+
+@media (max-width: 440px) {
+    .calendar-app {
+        padding: 18px 14px;
+    }
+
+    .calendar-form {
+        flex-wrap: wrap;
+    }
+
+    .btn-print {
+        width: 100%;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-red: #f87171;
+        --color-blue: #60a5fa;
+        --color-card-bg: rgba(15, 23, 42, 0.94);
+        --color-sheet-bg: #1e293b;
+        --color-sheet-border: #334155;
+        --color-input-bg: #0f172a;
+        --color-input-border: #475569;
+        --color-text: #f1f5f9;
+        --color-btn-bg: #2563eb;
+        --color-btn-hover: #1d4ed8;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .btn-print {
+        transition: none;
+    }
 }
