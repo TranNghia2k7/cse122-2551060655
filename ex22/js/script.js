@@ -58,11 +58,17 @@ const initTheme = () => {
 
     if (window.matchMedia) {
         const mediaQuery = window.matchMedia("(prefers-color-scheme: dark)");
-        mediaQuery.addEventListener("change", (event) => {
+        const handleSystemThemeChange = (event) => {
             if (!readStoredTheme()) {
                 applyTheme(event.matches);
             }
-        });
+        };
+
+        if (mediaQuery.addEventListener) {
+            mediaQuery.addEventListener("change", handleSystemThemeChange);
+        } else if (mediaQuery.addListener) {
+            mediaQuery.addListener(handleSystemThemeChange);
+        }
     }
 };
 
