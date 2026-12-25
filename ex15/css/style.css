@@ -1,0 +1,68 @@
+:root {
+    --color-page-bg: #0f172a;
+    --color-shell: #111827;
+    --color-screen-bg: #022c22;
+    --color-screen-text: #4ade80;
+    --color-num: #25313f;
+    --color-num-hover: #334155;
+    --color-op: #0d6efd;
+    --color-op-hover: #0b5ed7;
+    --color-equals: #16a34a;
+    --color-equals-hover: #15803d;
+    --color-clear: #dc2626;
+    --color-clear-hover: #b91c1c;
+    --color-util: #374151;
+    --color-util-hover: #4b5563;
+    --font-sans: "Segoe UI", Arial, sans-serif;
+    --font-mono: "Courier New", Consolas, monospace;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 28px 16px;
+    background-color: var(--color-page-bg);
+    font-family: var(--font-sans);
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.calculator-page {
+    width: 100%;
+    max-width: 340px;
+    margin: auto;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+    padding: 18px;
+    background-color: var(--color-shell);
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.calc-keypad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 9px;
+}
