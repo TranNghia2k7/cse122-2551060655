@@ -11,7 +11,8 @@ cse122-2551060655/
 ├── README.md
 ├── docs/
 │   ├── ex21.png
-│   └── ex22.png
+│   ├── ex22.png
+│   └── ex23.png
 ├── ex01/
 │   ├── index.html
 │   └── css/
@@ -46,12 +47,18 @@ cse122-2551060655/
 │       ├── Nen_banner.jpg
 │       ├── Qcao01.gif
 │       └── Qcao02.gif
-└── ex22/
+├── ex22/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── script.js
+└── ex23/
     ├── index.html
     ├── css/
     │   └── style.css
-    └── js/
-        └── script.js
+    └── images/
+        └── 1-vinh-ha-long.jpg ... 6-phong-nha.jpg
 ```
 
 Mỗi bài tập được tổ chức trong thư mục riêng `exNN/` gồm tệp HTML chính (`index.html`), tệp định kiểu riêng (`css/style.css`) và thư mục tài nguyên ảnh (`images/`) nếu có.
@@ -66,6 +73,7 @@ Mỗi bài tập được tổ chức trong thư mục riêng `exNN/` gồm tệ
 | Bài 20 | `ex20/` | Phòng thí nghiệm 13 hiệu ứng ảnh với CSS3 Filter (`grayscale`, `invert`, `drop-shadow`, `blur`, `opacity`), `transform`, SVG `<filter>` (`Wave`), chữ ánh kim `background-clip: text`, tương tác JS & hỗ trợ ARIA |
 | Bài 21 | `ex21/` | Cổng thông tin 4 vùng với CSS Grid Areas (`banner`, `menu`, `main`, `qc`), menu dọc gradient đỏ, thanh menu con màu vàng `#FFE082`, responsive gộp 1 cột & Dark Mode |
 | Bài 22 | `ex22/` | Chuyển đổi giao diện Sáng / Tối với 5 biến CSS (`:root`, `body.toi`), nút gạt pill `64×32` trượt `::after`, `js/script.js` đồng bộ ARIA & lưu `localStorage` |
+| Bài 23 | `ex23/` | Thư viện 6 ảnh danh thắng Việt Nam — Grid 3 cột, `overflow: hidden`, Hover Zoom `scale(1.12)` mượt `0.4s`, lớp phủ `linear-gradient`, hỗ trợ focus bàn phím, Responsive & Dark Mode |
 
 ## Chi tiết & Demo các bài tập
 
@@ -88,6 +96,14 @@ Mỗi bài tập được tổ chức trong thư mục riêng `exNN/` gồm tệ
 - **Tương tác JavaScript (`ex22/js/script.js`)**: bật/tắt class `.toi` bằng `classList.toggle`, đồng bộ `role="switch"`, `aria-checked`, tooltip `title`, dòng trạng thái `aria-live="polite"`, lưu lựa chọn vào `localStorage` và lắng nghe `prefers-color-scheme`.
 
 ![Demo Bài 22 — Chuyển đổi giao diện Sáng / Tối](docs/ex22.png)
+
+### Bài 23 — Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom (`ex23/`)
+
+- **Lưới 6 ảnh 3 cột (`repeat(3, 1fr)`, `gap: 16px`, `max-width: 1000px`)**: hiển thị 6 danh thắng (*Vịnh Hạ Long · Hang Sơn Đoòng · Thác Bản Giốc · Fansipan · Đồng bằng sông Cửu Long · Động Phong Nha*) bằng thẻ ngữ nghĩa `<figure>` / `<figcaption>` với đúng kích thước gốc của từng ảnh.
+- **Hiệu ứng phóng to không tràn khung**: khung thẻ bo góc `12px`, `position: relative` và `overflow: hidden`; ảnh cao `180px` (`object-fit: cover`, mặc định `scale(1.02)`) phóng mượt lên `scale(1.12)` trong `0.4s ease` khi rê chuột hoặc focus bàn phím (`tabindex="0"`).
+- **Lớp phủ chú thích đáy ảnh**: `position: absolute; inset: auto 0 0 0` với nền chuyển sắc `linear-gradient(transparent, rgba(0, 0, 0, 0.75))` chữ trắng rõ nét; responsive 3 → 2 → 1 cột kèm Dark Mode và `prefers-reduced-motion`.
+
+![Demo Bài 23 — Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom](docs/ex23.png)
 
 ## Công nghệ sử dụng
 
