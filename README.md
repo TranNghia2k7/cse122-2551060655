@@ -12,7 +12,8 @@ cse122-2551060655/
 ├── docs/
 │   ├── ex21.png
 │   ├── ex22.png
-│   └── ex23.png
+│   ├── ex23.png
+│   └── ex24.png
 ├── ex01/
 │   ├── index.html
 │   └── css/
@@ -53,12 +54,16 @@ cse122-2551060655/
 │   │   └── style.css
 │   └── js/
 │       └── script.js
-└── ex23/
+├── ex23/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│       └── 1-vinh-ha-long.jpg ... 6-phong-nha.jpg
+└── ex24/
     ├── index.html
-    ├── css/
-    │   └── style.css
-    └── images/
-        └── 1-vinh-ha-long.jpg ... 6-phong-nha.jpg
+    └── css/
+        └── style.css
 ```
 
 Mỗi bài tập được tổ chức trong thư mục riêng `exNN/` gồm tệp HTML chính (`index.html`), tệp định kiểu riêng (`css/style.css`) và thư mục tài nguyên ảnh (`images/`) nếu có.
@@ -74,6 +79,7 @@ Mỗi bài tập được tổ chức trong thư mục riêng `exNN/` gồm tệ
 | Bài 21 | `ex21/` | Cổng thông tin 4 vùng với CSS Grid Areas (`banner`, `menu`, `main`, `qc`), menu dọc gradient đỏ, thanh menu con màu vàng `#FFE082`, responsive gộp 1 cột & Dark Mode |
 | Bài 22 | `ex22/` | Chuyển đổi giao diện Sáng / Tối với 5 biến CSS (`:root`, `body.toi`), nút gạt pill `64×32` trượt `::after`, `js/script.js` đồng bộ ARIA & lưu `localStorage` |
 | Bài 23 | `ex23/` | Thư viện 6 ảnh danh thắng Việt Nam — Grid 3 cột, `overflow: hidden`, Hover Zoom `scale(1.12)` mượt `0.4s`, lớp phủ `linear-gradient`, hỗ trợ focus bàn phím, Responsive & Dark Mode |
+| Bài 24 | `ex24/` | Bảng giá khoá học 3 gói (Starter · Pro `Bootstrap 6` · Team) bằng CSS thuần — Grid `repeat(3, 1fr)`, Flexbox căn đáy nút, `.plan.hot` nổi bật `translateY(-10px)` & bóng tím, Responsive `<= 768px` & Dark Mode |
 
 ## Chi tiết & Demo các bài tập
 
@@ -105,6 +111,17 @@ Mỗi bài tập được tổ chức trong thư mục riêng `exNN/` gồm tệ
 
 ![Demo Bài 23 — Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom](docs/ex23.png)
 
+### Bài 24 — Bảng giá dịch vụ 3 gói chuyên nghiệp (`ex24/`)
+
+- **100% CSS thuần (không nạp Bootstrap)**: chia lưới 3 cột đều nhau (`repeat(3, 1fr)`, `gap: 20px`, `align-items: stretch`); bên trong mỗi `<article class="plan">` dùng Flexbox dọc với `.plan-features { flex: 1; }` để 3 nút CTA luôn thẳng hàng ở đáy.
+- **3 gói dịch vụ chuẩn đặc tả cập nhật**:
+  - **Starter** (*CƠ BẢN*, `0 đ`): 12 bài HTML/CSS, Video hướng dẫn, Hỗ trợ qua email — nút *Bắt đầu*.
+  - **Pro** (*PHỔ BIẾN NHẤT*, `499 k/tháng`, `.plan.hot`): 30 bài HTML/CSS/JS, **Bootstrap 6**, Chấm bài + phản hồi, Hỗ trợ 1-1 — viền `2px solid #4f46e5`, nâng cao `transform: translateY(-10px)`, đổ bóng `rgba(79, 70, 229, 0.22)` và nút *Đăng ký ngay* nền tím chàm `#4f46e5`.
+  - **Team** (*NÂNG CAO*, `1.2 tr/tháng`): Mọi quyền lợi gói Pro, Dự án nhóm, Mentor riêng — nút *Liên hệ*.
+- **Responsive & Trợ năng**: ở `<= 768px` lưới chuyển về 1 cột và bỏ `transform: translateY(-10px)` của gói Pro; hỗ trợ Dark Mode (`prefers-color-scheme: dark`), `prefers-reduced-motion` và `aria-label` chi tiết cho từng thẻ & nút bấm.
+
+![Demo Bài 24 — Bảng giá dịch vụ 3 gói chuyên nghiệp](docs/ex24.png)
+
 ## Công nghệ sử dụng
 
 - **HTML5**: Cấu trúc ngữ nghĩa (`header`, `main`, `article`, `section`, `aside`, `figure`), hỗ trợ trợ năng ARIA (`aria-label`, `aria-labelledby`, `aria-pressed`, `aria-live`) và SVG Filter (`feTurbulence`, `feDisplacementMap`).
@@ -118,7 +135,7 @@ Mỗi bài tập được tổ chức trong thư mục riêng `exNN/` gồm tệ
    git clone https://github.com/TranNghia2k7/cse122-2551060655.git
    cd cse122-2551060655
    ```
-2. Mở trực tiếp tệp `index.html` trong thư mục bài cần xem (ví dụ `ex18/index.html`, `ex21/index.html`) bằng trình duyệt web, hoặc dùng tiện ích **Live Server** trong VS Code.
+2. Mở trực tiếp tệp `index.html` trong thư mục bài cần xem (ví dụ `ex21/index.html`, `ex22/index.html`, `ex23/index.html`, `ex24/index.html`) bằng trình duyệt web, hoặc dùng tiện ích **Live Server** trong VS Code.
 
 ## Tác giả
 
