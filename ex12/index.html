@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Ứng dụng In lịch tờ bloc theo Ngày – Tháng – Năm bằng JavaScript.">
+    <meta name="description" content="Ứng dụng In lịch tờ bloc theo Ngày – Tháng – Năm hiển thị thứ trong tuần và lời chào theo buổi.">
     <title>In lịch tờ theo Ngày – Tháng – Năm</title>
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
@@ -11,6 +11,36 @@
 <body>
     <main class="calendar-app">
         <h1 class="sr-only">Ứng dụng In lịch tờ theo Ngày – Tháng – Năm</h1>
+
+        <section class="calendar-sheet" id="calendar-sheet" aria-live="polite" aria-label="Tờ lịch ngày đã chọn">
+            <div class="calendar-year" id="cal-year">2026</div>
+            <div class="calendar-month" id="cal-month">Tháng 12</div>
+            <div class="calendar-day" id="cal-day">25</div>
+            <div class="calendar-weekday" id="cal-weekday">Thứ Sáu</div>
+        </section>
+
+        <p class="greeting-text" id="greeting-text" aria-live="polite">Chào buổi sáng!</p>
+
+        <form class="calendar-form" id="calendar-form" novalidate aria-label="Biểu mẫu tra cứu ngày tháng năm">
+            <div class="input-group">
+                <label for="input-day">Ngày</label>
+                <input type="number" id="input-day" name="day" min="1" max="31" value="25" required>
+            </div>
+
+            <div class="input-group">
+                <label for="input-month">Tháng</label>
+                <input type="number" id="input-month" name="month" min="1" max="12" value="12" required>
+            </div>
+
+            <div class="input-group">
+                <label for="input-year">Năm</label>
+                <input type="number" id="input-year" name="year" min="1900" max="2100" value="2026" required>
+            </div>
+
+            <button type="submit" class="btn-print">In lịch</button>
+        </form>
+
+        <p class="form-error" id="form-error" role="alert" aria-live="assertive"></p>
     </main>
 </body>
 </html>
