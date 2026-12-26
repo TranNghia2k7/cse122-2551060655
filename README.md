@@ -1,8 +1,8 @@
 # CSE122 — Phát triển ứng dụng Web cơ bản
 
-Kho lưu trữ bài tập thực hành môn **Phát triển ứng dụng Web cơ bản (CSE122)** xây dựng bằng HTML5, CSS3 và JavaScript thuần.
+Kho bài tập thực hành môn **Phát triển ứng dụng Web cơ bản (CSE122)** bằng HTML5, CSS3 và JavaScript thuần.
 
-## Installation & Usage (Cài đặt & Hướng dẫn chạy)
+## Installation & Usage
 
 ```bash
 git clone https://github.com/TranNghia2k7/cse122-2551060655.git
@@ -10,10 +10,10 @@ cd cse122-2551060655
 npx serve .
 ```
 
-- Mở trực tiếp `exNN/index.html` trên trình duyệt (ví dụ `ex21/index.html`, `ex22/index.html`, `ex23/index.html`, `ex24/index.html`) hoặc chạy **Live Server** trong VS Code.
-- Hỗ trợ đầy đủ điều hướng chuột, bàn phím (`Tab`, `Enter`, `Space`), Responsive và chế độ Sáng/Tối.
+- Mở trực tiếp `exNN/index.html` (ví dụ `ex12/index.html` – `ex17/index.html`) trên trình duyệt hoặc dùng **Live Server** trong VS Code.
+- Hỗ trợ chuột, bàn phím (`Enter`, `Backspace`, `Escape`, `Tab`), Responsive và Dark/Light Mode.
 
-## Author & Contact (Tác giả & Liên hệ)
+## Author & Contact
 
 - **Sinh viên**: Trần Trung Nghĩa (MSSV: `2551060655`)
 - **GitHub**: https://github.com/TranNghia2k7/cse122-2551060655
@@ -26,41 +26,45 @@ cse122-2551060655/
 ├── .gitignore
 ├── package.json
 ├── README.md
-├── docs/              # Ảnh chụp demo giao diện (ex21.png .. ex24.png)
-└── exNN/              # Mỗi bài độc lập (ex01 .. ex24)
-    ├── index.html     # Cấu trúc HTML5 ngữ nghĩa + ARIA
-    ├── css/style.css  # Biến CSS :root, Grid/Flexbox, Responsive, Dark Mode
-    ├── js/script.js   # Tương tác JavaScript thuần (khi bài yêu cầu)
-    └── images/        # Tài nguyên hình ảnh cục bộ
+├── docs/              # Ảnh demo: ex12.png..ex17.png, ex21.png..ex24.png
+└── exNN/              # ex01..ex24: index.html, css/style.css, js/script.js, images/
 ```
 
-## Tổng hợp bài tập & Demo
+## Tổng hợp bài tập
 
 | Bài | Thư mục | Chủ đề & Kỹ thuật chính |
 | --- | --- | --- |
-| Bài 01–11 | `ex01/`–`ex11/` | HTML5 cơ bản, thẻ ngữ nghĩa, bảng, biểu mẫu, `figure`/`figcaption` |
-| Bài 18–20 | `ex18/`–`ex20/` | Grid 2 cột & Drop Cap, `text-shadow` kép, 13 hiệu ứng CSS3 & SVG Filter |
-| Bài 21 | `ex21/` | Cổng thông tin 4 vùng với CSS Grid Areas (`banner`, `menu`, `main`, `qc`), responsive 1 cột |
-| Bài 22 | `ex22/` | Chuyển đổi Sáng/Tối với 5 biến CSS (`:root`, `body.toi`), nút gạt pill `64×32` & `js/script.js` |
-| Bài 23 | `ex23/` | Thư viện 6 ảnh nghệ thuật (`.luoi-anh`, `.o-anh`, `.lop-phu`), Hover Zoom `scale(1.12)` mượt `0.4s` |
-| Bài 24 | `ex24/` | Pricing Table 3 gói (Starter · Pro `Bootstrap 6` · Team) bằng CSS thuần, `.plan.hot` `translateY(-10px)` |
+| Bài 01–11 | `ex01/`–`ex11/` | HTML5 cơ bản, thẻ ngữ nghĩa, bảng, form, `figure`/`figcaption` |
+| Bài 12 | `ex12/` | In lịch tờ bloc — `Date`, `Intl.DateTimeFormat('vi-VN')`, `preventDefault()`, `Nen.gif` |
+| Bài 13 | `ex13/` | Đồng hồ số LED — 8 ảnh GIF (`00.gif`–`09.gif`, `haicham.gif`), `setInterval(1000)` |
+| Bài 14 | `ex14/` | 6 Kỳ quan thiên nhiên Việt Nam — kết xuất DOM an toàn từ mảng JS, Grid 3 cột |
+| Bài 15 | `ex15/` | Máy tính bỏ túi — lưới 4×6, Shunting-Yard an toàn (không `eval()`), hỗ trợ bàn phím |
+| Bài 16 | `ex16/` | To-do List — mảng trạng thái, thêm/hoàn thành/xoá DOM, đếm tự động, `localStorage` |
+| Bài 17 | `ex17/` | Form Validation — kiểm tra trực tiếp (`input`) & `submit`, Regex Email, khớp mật khẩu |
+| Bài 18–24 | `ex18/`–`ex24/` | CSS3 Grid Areas, Drop Cap, SVG Filter, Dark/Light Switch, Hover Zoom, Pricing Table |
 
-### Bài 21 — Cổng thông tin 4 vùng (`ex21/`)
-Dùng `grid-template-areas: "banner banner banner" "menu main qc"`, menu dọc gradient đỏ, thanh menu con `#FFE082`, responsive `<= 768px` và Dark Mode.
+## Chi tiết & Demo Chương 2 (Bài 12 – Bài 17)
 
-![Demo Bài 21](docs/ex21.png)
+### Bài 12 — In lịch tờ theo Ngày – Tháng – Năm (`ex12/`)
+Hiển thị tờ lịch 4 dòng (`2026`, `Tháng 12`, số ngày `52px`, thứ tính bằng `Intl.DateTimeFormat('vi-VN')`), lời chào theo giờ, kiểm tra ngày tràn lịch và `preventDefault()`.
+![Demo Bài 12](docs/ex12.png)
 
-### Bài 22 — Chuyển đổi giao diện Sáng / Tối (`ex22/`)
-Khai báo `--nen`, `--chu`, `--the`, `--vien`, `--nhan` trong `:root` và `body.toi`; `ex22/js/script.js` (nạp trước `</body>`) bật/tắt `.toi`, đồng bộ `aria-checked`, tooltip và lưu `localStorage`.
+### Bài 13 — Đồng hồ số điện tử thời gian thực (`ex13/`)
+Tách `Math.floor(n/10)` và `n%10` ánh xạ sang `00.gif`–`09.gif`, cập nhật mỗi giây bằng `setInterval` không nháy DOM, dấu hai chấm nhấp nháy và lời chào theo giờ.
+![Demo Bài 13](docs/ex13.png)
 
-![Demo Bài 22](docs/ex22.png)
+### Bài 14 — 6 Kỳ quan thiên nhiên Việt Nam (`ex14/`)
+Dải tiêu đề `#2E7D32` chữ `#FFEB3B`, đoạn dẫn nhập nghiêng và lưới 3 cột 6 thẻ kỳ quan kết xuất bằng `document.createElement` từ mảng dữ liệu trong `ex14/js/script.js`.
+![Demo Bài 14](docs/ex14.png)
 
-### Bài 23 — Thư viện ảnh Hover Zoom (`ex23/`)
-Lưới 3 cột `.luoi-anh`, thẻ `.o-anh` (`overflow: hidden`, bo góc `12px`), lớp phủ `.lop-phu` chuyển sắc đáy ảnh, phóng to `scale(1.12)` mượt khi hover/focus bàn phím.
+### Bài 15 — Máy tính bỏ túi (`ex15/`)
+Vỏ `#111827`, màn hình `#022c22` chữ `#4ade80`, lưới 4×6 (`0` chiếm 2 cột, `=` chiếm 3 cột), bộ tính Shunting-Yard chống lỗi chia 0 (không dùng `eval()`) và điều khiển bàn phím.
+![Demo Bài 15](docs/ex15.png)
 
-![Demo Bài 23](docs/ex23.png)
+### Bài 16 — Danh sách việc cần làm (`ex16/`)
+Giao diện tím `#6d28d9`, hỗ trợ thêm qua Enter/nút bấm, tích hoàn thành (`line-through`), xoá, tự đếm việc chưa xong và lưu trạng thái bằng `localStorage`.
+![Demo Bài 16](docs/ex16.png)
 
-### Bài 24 — Bảng giá 3 gói dịch vụ (`ex24/`)
-100% CSS thuần (không Bootstrap), gói Pro (`.plan.hot`, **Bootstrap 6**) viền `#4f46e5`, nâng `translateY(-10px)`, responsive `<= 768px` bỏ offset.
-
-![Demo Bài 24](docs/ex24.png)
+### Bài 17 — Kiểm tra dữ liệu biểu mẫu (`ex17/`)
+Kiểm tra trực tiếp 4 trường (Họ tên `>= 2` ký tự, Email chuẩn Regex, Mật khẩu `>= 6` ký tự, Xác nhận khớp) với viền/thông báo xanh `#16a34a` hoặc đỏ `#dc2626`.
+![Demo Bài 17](docs/ex17.png)
