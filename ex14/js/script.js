@@ -65,7 +65,7 @@ const renderWonders = () => {
 
     WONDERS.forEach((item) => {
         const card = document.createElement("article");
-        card.className = "wonder-card";
+        card.className = "wonder-card the";
 
         const img = document.createElement("img");
         img.src = item.image;
@@ -73,7 +73,7 @@ const renderWonders = () => {
         img.width = item.width;
         img.height = item.height;
         img.decoding = "async";
-        if (item.index <= 3) {
+        if (item.index === 1) {
             img.setAttribute("fetchpriority", "high");
         }
 
