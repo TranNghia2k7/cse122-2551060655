@@ -1,3 +1,4 @@
+/* ===== Bài 13: Đồng hồ số LED thời gian thực — Variables & Base ===== */
 :root {
     --color-page-bg: #f1f5f9;
     --color-clock-bg: #000000;
@@ -88,6 +89,17 @@ body {
     text-align: center;
 }
 
+.page-footer {
+    font-size: 12px;
+    color: #64748b;
+    text-align: center;
+}
+
+.page-footer p {
+    margin: 0;
+}
+
+/* ===== Responsive & Dark Mode ===== */
 @media (max-width: 460px) {
     .digital-clock {
         padding: 12px;
