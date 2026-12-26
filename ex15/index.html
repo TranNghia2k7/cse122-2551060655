@@ -6,47 +6,52 @@
     <meta name="description" content="Ứng dụng máy tính bỏ túi đơn giản với lưới phím CSS Grid và bộ tính biểu thức JavaScript an toàn.">
     <title>Máy tính bỏ túi — Calculator</title>
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" defer></script>
 </head>
 <body>
     <main class="calculator-page">
         <h1 class="sr-only">Ứng dụng Máy tính bỏ túi đơn giản</h1>
 
-        <section class="calculator" aria-label="Máy tính bỏ túi">
-            <div class="calc-screen" role="region" aria-label="Màn hình hiển thị phép tính và kết quả">
-                <div class="calc-expression" id="calc-expression" aria-live="polite">0</div>
-                <output class="calc-result" id="calc-result" aria-live="polite">0</output>
+        <section class="calculator may-tinh" aria-label="Máy tính bỏ túi">
+            <div class="calc-screen man-hinh" role="region" aria-label="Màn hình hiển thị phép tính và kết quả">
+                <div class="calc-expression phep-tinh" id="calc-expression" aria-live="polite">0</div>
+                <output class="calc-result ket-qua" id="calc-result" aria-live="polite">0</output>
             </div>
 
-            <div class="calc-keypad" id="calc-keypad" role="group" aria-label="Bàn phím số và phép tính">
-                <button type="button" class="key key-clear" data-action="clear" aria-label="Xóa toàn bộ">C</button>
-                <button type="button" class="key key-op" data-value="(" aria-label="Mở ngoặc">(</button>
-                <button type="button" class="key key-op" data-value=")" aria-label="Đóng ngoặc">)</button>
-                <button type="button" class="key key-op" data-value="%" aria-label="Chia lấy dư phần trăm">%</button>
+            <div class="calc-keypad luoi-phim" id="calc-keypad" role="group" aria-label="Bàn phím số và phép tính">
+                <button type="button" class="key key-clear xoa" data-action="clear" aria-label="Xóa toàn bộ">C</button>
+                <button type="button" class="key key-op op" data-value="(" aria-label="Mở ngoặc">(</button>
+                <button type="button" class="key key-op op" data-value=")" aria-label="Đóng ngoặc">)</button>
+                <button type="button" class="key key-op op" data-value="%" aria-label="Chia lấy dư phần trăm">%</button>
 
-                <button type="button" class="key key-num" data-value="7">7</button>
-                <button type="button" class="key key-num" data-value="8">8</button>
-                <button type="button" class="key key-num" data-value="9">9</button>
-                <button type="button" class="key key-op" data-value="/" aria-label="Chia">÷</button>
+                <button type="button" class="key key-num so" data-value="7">7</button>
+                <button type="button" class="key key-num so" data-value="8">8</button>
+                <button type="button" class="key key-num so" data-value="9">9</button>
+                <button type="button" class="key key-op op" data-value="/" aria-label="Chia">÷</button>
 
-                <button type="button" class="key key-num" data-value="4">4</button>
-                <button type="button" class="key key-num" data-value="5">5</button>
-                <button type="button" class="key key-num" data-value="6">6</button>
-                <button type="button" class="key key-op" data-value="*" aria-label="Nhân">×</button>
+                <button type="button" class="key key-num so" data-value="4">4</button>
+                <button type="button" class="key key-num so" data-value="5">5</button>
+                <button type="button" class="key key-num so" data-value="6">6</button>
+                <button type="button" class="key key-op op" data-value="*" aria-label="Nhân">×</button>
 
-                <button type="button" class="key key-num" data-value="1">1</button>
-                <button type="button" class="key key-num" data-value="2">2</button>
-                <button type="button" class="key key-num" data-value="3">3</button>
-                <button type="button" class="key key-op" data-value="-" aria-label="Trừ">−</button>
+                <button type="button" class="key key-num so" data-value="1">1</button>
+                <button type="button" class="key key-num so" data-value="2">2</button>
+                <button type="button" class="key key-num so" data-value="3">3</button>
+                <button type="button" class="key key-op op" data-value="-" aria-label="Trừ">−</button>
 
-                <button type="button" class="key key-num key-wide" data-value="0">0</button>
-                <button type="button" class="key key-num" data-value="." aria-label="Dấu thập phân">.</button>
-                <button type="button" class="key key-op" data-value="+" aria-label="Cộng">+</button>
+                <button type="button" class="key key-num so key-wide rong" data-value="0">0</button>
+                <button type="button" class="key key-num so" data-value="." aria-label="Dấu thập phân">.</button>
+                <button type="button" class="key key-op op" data-value="+" aria-label="Cộng">+</button>
 
                 <button type="button" class="key key-util" data-action="backspace" aria-label="Xóa một ký tự">⌫</button>
-                <button type="button" class="key key-equals" data-action="equals" aria-label="Tính kết quả">=</button>
+                <button type="button" class="key key-equals bang" data-action="equals" aria-label="Tính kết quả">=</button>
             </div>
         </section>
+
+        <footer class="page-footer">
+            <p>CSE122 — Bài 15 · Trần Trung Nghĩa (2551060655)</p>
+        </footer>
     </main>
+
+    <script src="js/script.js"></script>
 </body>
 </html>
