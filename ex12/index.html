@@ -6,25 +6,24 @@
     <meta name="description" content="Ứng dụng In lịch tờ bloc theo Ngày – Tháng – Năm hiển thị thứ trong tuần và lời chào theo buổi.">
     <title>In lịch tờ theo Ngày – Tháng – Năm</title>
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" defer></script>
 </head>
 <body>
-    <main class="calendar-app">
+    <main class="calendar-app khung-bai">
         <h1 class="sr-only">Ứng dụng In lịch tờ theo Ngày – Tháng – Năm</h1>
 
-        <section class="calendar-sheet" id="calendar-sheet" aria-live="polite" aria-label="Tờ lịch ngày đã chọn">
-            <div class="calendar-year" id="cal-year">2026</div>
-            <div class="calendar-month" id="cal-month">Tháng 12</div>
-            <div class="calendar-day" id="cal-day">25</div>
-            <div class="calendar-weekday" id="cal-weekday">Thứ Sáu</div>
+        <section class="calendar-sheet to-lich" id="calendar-sheet" aria-live="polite" aria-label="Tờ lịch ngày đã chọn">
+            <div class="calendar-year nam" id="cal-year">2026</div>
+            <div class="calendar-month thang" id="cal-month">Tháng 12</div>
+            <div class="calendar-day ngay" id="cal-day">26</div>
+            <div class="calendar-weekday thu" id="cal-weekday">Thứ Bảy</div>
         </section>
 
-        <p class="greeting-text" id="greeting-text" aria-live="polite">Chào buổi sáng!</p>
+        <p class="greeting-text chao" id="greeting-text" aria-live="polite">Chào buổi sáng!</p>
 
         <form class="calendar-form" id="calendar-form" novalidate aria-label="Biểu mẫu tra cứu ngày tháng năm">
             <div class="input-group">
                 <label for="input-day">Ngày</label>
-                <input type="number" id="input-day" name="day" min="1" max="31" value="25" required>
+                <input type="number" id="input-day" name="day" min="1" max="31" value="26" required>
             </div>
 
             <div class="input-group">
@@ -41,6 +40,12 @@
         </form>
 
         <p class="form-error" id="form-error" role="alert" aria-live="assertive"></p>
+
+        <footer class="page-footer">
+            <p>CSE122 — Bài 12 · Trần Trung Nghĩa (2551060655)</p>
+        </footer>
     </main>
+
+    <script src="js/script.js"></script>
 </body>
 </html>
