@@ -72,7 +72,7 @@ const renderWonders = () => {
         img.alt = item.alt;
         img.width = item.width;
         img.height = item.height;
-        img.decoding = "async";
+        img.decoding = "sync";
         if (item.index === 1) {
             img.setAttribute("fetchpriority", "high");
         }
