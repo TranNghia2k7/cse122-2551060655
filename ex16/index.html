@@ -6,17 +6,16 @@
     <meta name="description" content="Ứng dụng quản lý danh sách việc cần làm (To-do List) với JavaScript thuần và bộ đếm tự động.">
     <title>Danh sách việc cần làm — To-do List</title>
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" defer></script>
 </head>
 <body>
     <main class="todo-page">
-        <article class="todo-app" aria-labelledby="todo-title">
+        <article class="todo-app ung-dung" aria-labelledby="todo-title">
             <header class="todo-header">
                 <h1 id="todo-title">Danh sách việc cần làm</h1>
                 <p>Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript.</p>
             </header>
 
-            <form class="todo-form" id="todo-form" aria-label="Thêm công việc mới">
+            <form class="todo-form thanh-nhap" id="todo-form" aria-label="Thêm công việc mới">
                 <label for="todo-input" class="sr-only">Nhập tên công việc mới</label>
                 <input
                     type="text"
@@ -30,10 +29,12 @@
 
             <ul class="todo-list" id="todo-list" aria-label="Danh sách các công việc"></ul>
 
-            <footer class="todo-footer">
+            <footer class="todo-footer chan-trang">
                 <p class="todo-count" id="todo-count" aria-live="polite">Còn 0 việc chưa hoàn thành</p>
             </footer>
         </article>
     </main>
+
+    <script src="js/script.js"></script>
 </body>
 </html>

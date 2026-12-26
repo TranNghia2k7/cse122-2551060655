@@ -63,7 +63,7 @@ const renderTasks = () => {
 
         const checkBtn = document.createElement("button");
         checkBtn.type = "button";
-        checkBtn.className = "todo-check";
+        checkBtn.className = "todo-check o-kiem";
         checkBtn.setAttribute("aria-pressed", String(task.done));
         checkBtn.setAttribute(
             "aria-label",
@@ -71,12 +71,12 @@ const renderTasks = () => {
         );
 
         const textSpan = document.createElement("span");
-        textSpan.className = "todo-text";
+        textSpan.className = "todo-text ten-viec";
         textSpan.textContent = task.text;
 
         const deleteBtn = document.createElement("button");
         deleteBtn.type = "button";
-        deleteBtn.className = "btn-delete";
+        deleteBtn.className = "btn-delete nut-xoa";
         deleteBtn.textContent = "Xoá";
         deleteBtn.setAttribute("aria-label", `Xoá công việc: ${task.text}`);
 
