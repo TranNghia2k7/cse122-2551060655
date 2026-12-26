@@ -6,25 +6,30 @@
     <meta name="description" content="Đồng hồ số điện tử thời gian thực bằng ảnh LED 7 thanh và setInterval kèm lời chào theo giờ.">
     <title>Đồng hồ số điện tử thời gian thực</title>
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" defer></script>
 </head>
 <body>
     <main class="clock-app">
         <h1 class="sr-only">Đồng hồ số điện tử thời gian thực</h1>
 
-        <section class="digital-clock" id="digital-clock" role="timer" aria-label="Đồng hồ LED thời gian thực">
+        <section class="digital-clock dong-ho" id="digital-clock" role="timer" aria-label="Đồng hồ LED thời gian thực">
             <img id="hour-tens" class="clock-digit" src="images/00.gif" alt="0" width="16" height="21" decoding="async" fetchpriority="high">
-            <img id="hour-ones" class="clock-digit" src="images/00.gif" alt="0" width="16" height="21" decoding="async" fetchpriority="high">
-            <img id="colon-hm" class="clock-colon" src="images/haicham.gif" alt=":" width="16" height="21" decoding="async" fetchpriority="high">
-            <img id="min-tens" class="clock-digit" src="images/00.gif" alt="0" width="16" height="21" decoding="async" fetchpriority="high">
-            <img id="min-ones" class="clock-digit" src="images/00.gif" alt="0" width="16" height="21" decoding="async" fetchpriority="high">
-            <img id="colon-ms" class="clock-colon" src="images/haicham.gif" alt=":" width="16" height="21" decoding="async" fetchpriority="high">
-            <img id="sec-tens" class="clock-digit" src="images/00.gif" alt="0" width="16" height="21" decoding="async" fetchpriority="high">
-            <img id="sec-ones" class="clock-digit" src="images/00.gif" alt="0" width="16" height="21" decoding="async" fetchpriority="high">
+            <img id="hour-ones" class="clock-digit" src="images/00.gif" alt="0" width="16" height="21" decoding="async">
+            <img id="colon-hm" class="clock-colon" src="images/haicham.gif" alt=":" width="16" height="21" decoding="async">
+            <img id="min-tens" class="clock-digit" src="images/00.gif" alt="0" width="16" height="21" decoding="async">
+            <img id="min-ones" class="clock-digit" src="images/00.gif" alt="0" width="16" height="21" decoding="async">
+            <img id="colon-ms" class="clock-colon" src="images/haicham.gif" alt=":" width="16" height="21" decoding="async">
+            <img id="sec-tens" class="clock-digit" src="images/00.gif" alt="0" width="16" height="21" decoding="async">
+            <img id="sec-ones" class="clock-digit" src="images/00.gif" alt="0" width="16" height="21" decoding="async">
             <span class="sr-only" id="clock-text">00:00:00</span>
         </section>
 
-        <p class="greeting-box" id="greeting-box" aria-live="polite">Chào buổi sáng!</p>
+        <p class="greeting-box chao" id="greeting-box" aria-live="polite">Chào buổi sáng!</p>
+
+        <footer class="page-footer">
+            <p>CSE122 — Bài 13 · Trần Trung Nghĩa (2551060655)</p>
+        </footer>
     </main>
+
+    <script src="js/script.js"></script>
 </body>
 </html>
