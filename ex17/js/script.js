@@ -28,11 +28,15 @@ const setFieldState = (field, isValid, message) => {
     if (!field.input || !field.msg) return;
 
     field.input.classList.toggle("is-valid", isValid);
+    field.input.classList.toggle("ok", isValid);
     field.input.classList.toggle("is-invalid", !isValid);
+    field.input.classList.toggle("loi", !isValid);
     field.input.setAttribute("aria-invalid", String(!isValid));
 
     field.msg.classList.toggle("is-valid", isValid);
+    field.msg.classList.toggle("ok", isValid);
     field.msg.classList.toggle("is-invalid", !isValid);
+    field.msg.classList.toggle("loi", !isValid);
     field.msg.textContent = isValid ? "✓ Hợp lệ" : `✗ ${message}`;
 };
 

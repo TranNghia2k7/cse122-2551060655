@@ -6,11 +6,10 @@
     <meta name="description" content="Biểu mẫu đăng ký tài khoản với kiểm tra dữ liệu phía trình duyệt bằng JavaScript.">
     <title>Đăng ký tài khoản — Form Validation</title>
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/script.js" defer></script>
 </head>
 <body>
     <main class="form-page">
-        <form class="register-card" id="register-form" novalidate aria-labelledby="register-title">
+        <form class="register-card the-dk" id="register-form" novalidate aria-labelledby="register-title">
             <header class="form-header">
                 <h1 id="register-title">Đăng ký tài khoản</h1>
                 <p>Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
@@ -26,7 +25,7 @@
                     autocomplete="name"
                     aria-describedby="full-name-msg"
                 >
-                <p class="field-msg" id="full-name-msg" aria-live="polite"></p>
+                <p class="field-msg tb" id="full-name-msg" aria-live="polite"></p>
             </div>
 
             <div class="field-group">
@@ -39,7 +38,7 @@
                     autocomplete="email"
                     aria-describedby="email-msg"
                 >
-                <p class="field-msg" id="email-msg" aria-live="polite"></p>
+                <p class="field-msg tb" id="email-msg" aria-live="polite"></p>
             </div>
 
             <div class="field-group">
@@ -52,7 +51,7 @@
                     autocomplete="new-password"
                     aria-describedby="password-msg"
                 >
-                <p class="field-msg" id="password-msg" aria-live="polite"></p>
+                <p class="field-msg tb" id="password-msg" aria-live="polite"></p>
             </div>
 
             <div class="field-group">
@@ -65,12 +64,18 @@
                     autocomplete="new-password"
                     aria-describedby="confirm-password-msg"
                 >
-                <p class="field-msg" id="confirm-password-msg" aria-live="polite"></p>
+                <p class="field-msg tb" id="confirm-password-msg" aria-live="polite"></p>
             </div>
 
             <button type="submit" class="btn-submit">Đăng ký</button>
             <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
         </form>
+
+        <footer class="page-footer">
+            <p>CSE122 — Bài 17 · Trần Trung Nghĩa (2551060655)</p>
+        </footer>
     </main>
+
+    <script src="js/script.js"></script>
 </body>
 </html>
