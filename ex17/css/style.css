@@ -1,3 +1,4 @@
+/* ===== Bài 17: Kiểm tra dữ liệu biểu mẫu — Variables & Form Card ===== */
 :root {
     --color-page-bg: #fff7ed;
     --color-surface: #ffffff;
@@ -89,12 +90,14 @@ body {
     outline-offset: 2px;
 }
 
-.field-group input.is-invalid {
+.field-group input.is-invalid,
+.field-group input.loi {
     border: 2px solid var(--color-error);
     background-color: var(--color-error-bg);
 }
 
-.field-group input.is-valid {
+.field-group input.is-valid,
+.field-group input.ok {
     border: 2px solid var(--color-valid);
     background-color: var(--color-input-bg);
 }
@@ -106,11 +109,13 @@ body {
     font-weight: 500;
 }
 
-.field-msg.is-invalid {
+.field-msg.is-invalid,
+.field-msg.loi {
     color: var(--color-error);
 }
 
-.field-msg.is-valid {
+.field-msg.is-valid,
+.field-msg.ok {
     color: var(--color-valid);
 }
 
@@ -153,6 +158,18 @@ body {
     color: var(--color-error);
 }
 
+.page-footer {
+    margin-top: 14px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--color-muted);
+}
+
+.page-footer p {
+    margin: 0;
+}
+
+/* ===== Responsive & Dark Mode ===== */
 @media (max-width: 520px) {
     .register-card {
         padding: 22px 16px;
