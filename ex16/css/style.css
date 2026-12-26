@@ -1,3 +1,4 @@
+/* ===== Bài 16: Danh sách việc cần làm (To-do List) — Variables & Layout ===== */
 :root {
     --color-page-bg: #f5f3ff;
     --color-surface: #ffffff;
@@ -216,6 +217,7 @@ body {
     color: var(--color-muted);
 }
 
+/* ===== Responsive & Dark Mode ===== */
 @media (max-width: 520px) {
     .todo-header,
     .todo-form,
